@@ -1,9 +1,9 @@
 @use "sass:meta";
-@import "../css/vendor/fontawesome.scss";
-@import "../css/plugins/swiper.scss";
-@import "../css/plugins/odometer.scss";
-@import "../css/vendor/animate.min.scss";
-@import "../css/vendor/bootstrap.min.scss";
+@include meta.load-css("../css/vendor/fontawesome.scss");
+@include meta.load-css("../css/plugins/swiper.scss");
+@include meta.load-css("../css/plugins/odometer.scss");
+@include meta.load-css("../css/vendor/animate.min.scss");
+@include meta.load-css("../css/vendor/bootstrap.min.scss");
 
 // custom css
 @include meta.load-css("style.scss");

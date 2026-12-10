@@ -41,7 +41,7 @@ export default function Services3() {
                             <Image
                                 className="tmp-scroll-trigger tmp-zoom-in animation-order-1"
                                 alt="latest-user-image"
-                                src="/assets/images/services/latest-services-user-image-two.png"
+                                src="/assets/images/services/latest-services-user-image-two.webp"
                                 width={1134}
                                 height={1176}
                             />

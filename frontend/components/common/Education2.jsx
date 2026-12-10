@@ -82,7 +82,7 @@ export default function Education() {
                                 <Image
                                     className="tmp-scroll-trigger tmp-zoom-in animation-order-1"
                                     alt="expert-img"
-                                    src="/assets/images/experiences/expert-img 14.36.21.jpg"
+                                    src="/assets/images/experiences/expert-img-14.36.21.webp"
                                     width={945}
                                     height={719}
                                 />
