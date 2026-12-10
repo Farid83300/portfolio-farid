@@ -1,4 +1,4 @@
-# <img src="./frontend/public/assets/images/logo/logo.png" width="36" alt=""> Portfolio — Farid Zaffalone
+# <img src="./frontend/public/assets/images/logo/logo.png" width="36" align="middle" alt=""> Portfolio — Farid Zaffalone
 
 Portfolio personnel de **Farid Zaffalone**, développeur freelance PHP/React & WordPress basé à Draguignan. Monorepo composé d'un frontend Next.js et d'une API PHP maison, avec un tableau de bord d'administration complet pour gérer articles, projets, services et messages sans jamais toucher à une base de données.
 
