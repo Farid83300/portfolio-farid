@@ -92,11 +92,6 @@ export default function PolitiqueDeConfidentialite() {
                                         l&apos;actualité du site. Base légale : votre consentement,
                                         que vous pouvez retirer à tout moment.
                                     </li>
-                                    <li>
-                                        <strong>Cookies de mesure d&apos;audience</strong> : Google
-                                        Analytics et Microsoft Clarity, voir le détail à la section
-                                        4. Base légale : votre consentement.
-                                    </li>
                                 </ul>
                                 <p>
                                     Aucune donnée bancaire n&apos;est collectée ou traitée par ce
@@ -117,16 +112,10 @@ export default function PolitiqueDeConfidentialite() {
                                     </li>
                                     <li>
                                         Vercel Inc. (hébergement du site public et de l&apos;espace
-                                        d&apos;administration, États-Unis)
+                                        d&apos;administration, mesure d&apos;audience, États-Unis)
                                     </li>
-                                    <li>
-                                        Google Ireland Ltd (Google Analytics, mesure
-                                        d&apos;audience)
-                                    </li>
-                                    <li>
-                                        Microsoft Ireland Operations Ltd (Microsoft Clarity, mesure
-                                        d&apos;audience)
-                                    </li>
+                                    <li>Google Ireland Ltd (mesure d&apos;audience avec Google Analytics)</li>
+                                    <li>Microsoft Ireland Operations Ltd (analyse de navigation avec Clarity)</li>
                                 </ul>
                                 <p>
                                     Aucune donnée n&apos;est vendue ni cédée à des tiers à des fins
@@ -151,28 +140,24 @@ export default function PolitiqueDeConfidentialite() {
                                     .
                                 </p>
 
-                                <h2>4. Cookies</h2>
+                                <h2>4. Cookies de mesure d&apos;audience</h2>
                                 <p>
-                                    Le site dépose les cookies suivants lors de votre navigation :
+                                    Le site utilise Google Analytics pour mesurer sa fréquentation.
+                                    Les cookies <code>_ga</code> et <code>_ga_*</code> permettent de
+                                    distinguer les visiteurs et de regrouper les pages consultées
+                                    au cours d&apos;une même visite.
                                 </p>
-                                <ul>
-                                    <li>
-                                        <strong>_ga, _ga_*</strong> — Google Analytics — mesure
-                                        d&apos;audience (pages visitées, provenance du trafic) —
-                                        conservés jusqu&apos;à 13 mois.
-                                    </li>
-                                    <li>
-                                        <strong>_clck, _clsk</strong> — Microsoft Clarity — analyse
-                                        du comportement de navigation (parcours, interactions) —
-                                        conservés jusqu&apos;à 1 an.
-                                    </li>
-                                </ul>
                                 <p>
-                                    Vous pouvez à tout moment vous opposer au dépôt de ces cookies
-                                    en configurant votre navigateur pour refuser les cookies, ou via
-                                    les extensions de blocage dédiées (ex. bloqueurs de traceurs).
-                                    Le refus de ces cookies n&apos;empêche pas l&apos;accès au site,
-                                    dont le fonctionnement n&apos;en dépend pas.
+                                    Le site utilise aussi Microsoft Clarity pour comprendre comment
+                                    les visiteurs parcourent les pages. Lorsque Clarity utilise des
+                                    cookies, <code>_clck</code> permet de reconnaître un navigateur
+                                    lors de visites successives et <code>_clsk</code> de relier les
+                                    pages consultées au cours d&apos;une même visite.
+                                </p>
+                                <p>
+                                    Vous pouvez consulter, bloquer ou supprimer ces cookies dans
+                                    les paramètres de confidentialité de votre navigateur. Le
+                                    portfolio reste accessible si vous les bloquez.
                                 </p>
 
                                 <h2>5. Durée de conservation</h2>
@@ -186,7 +171,6 @@ export default function PolitiqueDeConfidentialite() {
                                         désinscription (pour vous désinscrire, contactez-nous par
                                         e-mail à l&apos;adresse ci-dessus).
                                     </li>
-                                    <li>Cookies de mesure d&apos;audience : 13 mois maximum.</li>
                                 </ul>
 
                                 <h2>6. Sécurité des données</h2>
@@ -202,13 +186,8 @@ export default function PolitiqueDeConfidentialite() {
                                 <h2>7. Transferts de données hors Union européenne</h2>
                                 <p>
                                     L&apos;hébergement du site public et de l&apos;espace
-                                    d&apos;administration (Vercel) ainsi que les outils de mesure
-                                    d&apos;audience (Google Analytics, Microsoft Clarity) peuvent
-                                    impliquer un transfert de données vers les États-Unis. Ces
-                                    prestataires adhèrent au cadre du Data Privacy Framework
-                                    UE-États-Unis ou proposent des clauses contractuelles types de
-                                    la Commission européenne, garantissant un niveau de protection
-                                    adéquat de vos données.
+                                    d&apos;administration par Vercel peut impliquer un transfert de
+                                    données vers les États-Unis.
                                 </p>
 
                                 <h2>8. Vos droits</h2>
@@ -252,7 +231,7 @@ export default function PolitiqueDeConfidentialite() {
                                     dernière mise à jour figure ci-dessous.
                                 </p>
                                 <p>
-                                    <em>Dernière mise à jour : 6 septembre 2026.</em>
+                                    <em>Dernière mise à jour : 11 décembre 2026.</em>
                                 </p>
                             </div>
                         </div>

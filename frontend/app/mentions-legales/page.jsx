@@ -133,7 +133,7 @@ export default function MentionsLegales() {
                                 <p>
                                     Le traitement des données personnelles collectées via ce site
                                     (formulaire de contact, widget de chat, inscription à la
-                                    newsletter, cookies de mesure d&apos;audience) est détaillé dans
+                                    newsletter) est détaillé dans
                                     la{' '}
                                     <Link href="/politique-de-confidentialite">
                                         politique de confidentialité

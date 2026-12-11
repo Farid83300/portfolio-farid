@@ -65,28 +65,6 @@ const nextConfig = {
         // Plutôt que d'affaiblir la CSP prod avec 'unsafe-eval' pour ce seul besoin de
         // dev, elle n'est envoyée qu'au build de prod (`yarn build && yarn start`,
         // exactement ce que Vercel exécute), déjà vérifié sans erreur console/réseau.
-        // Restreint les origines de script/style/connexion/image à celles réellement
-        // utilisées (vérifiées dans le code : Google Analytics + Microsoft Clarity dans
-        // CookieConsent.jsx, EmailJS dans Contact2.jsx, Google Fonts dans app/layout.js,
-        // l'API backend elle-même). 'unsafe-inline' reste nécessaire pour script/style
-        // tant que le site utilise des scripts inline (gtag/clarity) et des styles
-        // injectés par les libs (Next/Sass/Bootstrap) sans système de nonce — ça
-        // n'annule pas la CSP : elle bloque toujours le chargement de script/style/
-        // connexion vers un domaine tiers non listé, le principal vecteur
-        // d'exfiltration en cas de XSS.
-        //
-        // 29/09 : ajout de https://*.clarity.ms en script-src (le script Clarity se
-        // charge depuis scripts.clarity.ms, un sous-domaine non couvert par
-        // www.clarity.ms seul) et de https://*.analytics.google.com en connect-src
-        // (GA4 envoie ses requêtes de mesure vers des endpoints régionaux sur ce
-        // domaine, ex. region1.analytics.google.com — différent de google-analytics.com).
-        //
-        // 02/10 : GA4 envoie aussi une requête secondaire vers stats.g.doubleclick.net
-        // (connect-src) et un pixel d'audiences vers www.google.fr/ads/ga-audiences
-        // (img-src, domaine selon la région du visiteur — .com ajouté en prévision).
-        // Les deux étaient bloqués silencieusement par la CSP, coupant la remontée
-        // de données vers Analytics et Clarity sans qu'aucune erreur ne soit visible
-        // ailleurs que dans la console navigateur.
         if (process.env.NODE_ENV === 'production') {
             headers.push({
                 key: 'Content-Security-Policy',

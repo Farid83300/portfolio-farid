@@ -33,7 +33,7 @@ Portfolio personnel de **Farid Zaffalone**, développeur freelance PHP/React & W
 - Compteurs de vues par page, indépendants du cache de rendu
 - Sanitisation systématique du contenu riche (HTML) saisi depuis l'admin avant affichage public
 - SEO : URLs canoniques, sitemap et robots.txt générés dynamiquement à partir du contenu réel
-- Consentement aux cookies conforme RGPD avant tout chargement d'outil de mesure d'audience
+- Mesure d’audience avec Google Analytics, Microsoft Clarity et Vercel Analytics
 - Interface d'administration responsive (mobile → desktop), protégée par JWT et 2FA
 
 ## Structure du dépôt

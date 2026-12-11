@@ -2,7 +2,6 @@ import { Rajdhani, Rubik } from 'next/font/google';
 import '../public/assets/scss/main.scss';
 import 'react-toastify/dist/ReactToastify.css';
 import LayoutWrapper from '@/components/common/LayoutWrapper';
-import CookieConsent from '@/components/common/CookieConsent';
 import Script from 'next/script';
 import { ToastContainer } from 'react-toastify';
 import { Analytics } from '@vercel/analytics/next';
@@ -50,7 +49,7 @@ export default function RootLayout({ children }) {
                     />
                     {children}
                 </LayoutWrapper>
-                <CookieConsent />
+                <Script src="/assets/js/portfolio-analytics.js" strategy="afterInteractive" />
                 <Analytics />
                 <SpeedInsights />
             </body>
